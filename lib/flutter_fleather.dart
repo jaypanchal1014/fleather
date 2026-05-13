@@ -1,5 +1,5 @@
-/// A Calculator.
-class Calculator {
-  /// Returns [value] plus 1.
-  int addOne(int value) => value + 1;
-}
+library flutter_fleather;
+
+export 'src/controller.dart';
+export 'src/toolbar.dart';
+export 'src/editor.dart';
